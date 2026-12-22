@@ -1,0 +1,11 @@
+{
+  "style": "manga",
+  "ink": "#1c1220",
+  "figure_size": 1100,
+  "icon_size": 460,
+  "icon_weight": 1.5,
+  "tints": {
+    "mine_deep": ["mine", "#0c2b3a", "#176a72", "#2f9c95", "#ffd257"],
+    "mine_rust": ["mine", "#a63d12", "#f08a24", "#ffc04a", "#fff0b0"]
+  }
+}
