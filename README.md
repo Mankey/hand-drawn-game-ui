@@ -69,22 +69,3 @@ The more you say about your game (character, place, real prices, what is being s
 Bundled fonts are under the SIL Open Font License, see `LICENSES/`.
 
 ---
-
-*(Deutsch)*
-
-Ein Skill für Claude. Er entwirft und baut Shop, HUD und Menüs für dein Spiel, die gezeichnet aussehen und sich wie ein Zeichentrick bewegen. Ohne Bild-KI: Blender stellt die Figuren hin, ein Programm zieht die Tuschelinien darüber.
-
-**Jedes Spiel bekommt seinen eigenen Look.** Der Bergbau-Laden in `assets/example` zeigt nur, wie es geht. Bitte nicht nachbauen, sonst sehen alle gleich aus.
-
-**Installieren**
-- Claude App: die Datei `hand-drawn-game-ui.skill` in den Einstellungen bei den Skills hochladen.
-- Claude Code: den Ordner `hand-drawn-game-ui` nach `~/.claude/skills/` legen (Windows: `C:\Users\DEINNAME\.claude\skills\`).
-
-**Du brauchst** Blender 4.2 oder neuer, Node 22 oder neuer, Python 3.10 oder neuer mit `numpy` und `pillow`, dazu Edge oder Chrome. Für Videos noch ffmpeg. Claude prüft das am Anfang selbst und sagt, was fehlt. Am besten läuft es mit Claude Code auf dem eigenen PC.
-
-**Sag zum Beispiel**
-- „Mach mir ein krasses Shop-UI für mein Angelspiel. Figur ist ein Pelikan.“
-- „Mein HUD sieht nach KI aus. Mach es neu, passend zu meinem Horrorspiel.“
-- „Hier ist mein Drache als glb. Bau eine Seite für das Starter-Paket und ein Video davon.“
-
-Je mehr du über dein Spiel sagst (Figur, Ort, echte Preise, was verkauft wird), desto weniger sieht es aus wie bei anderen.
